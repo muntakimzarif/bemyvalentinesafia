@@ -1,0 +1,51 @@
+body {
+    background-color: #ffe6e6; /* Light pink background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    text-align: center;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+img {
+    width: 200px; /* Limits the size of the GIF */
+    height: auto;
+}
+
+h1 {
+    color: #ff4d4d; /* Darker red text */
+}
+
+.btn-container {
+    margin-top: 20px;
+}
+
+button {
+    font-size: 18px;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yes-btn {
+    background-color: #4CAF50; /* Green */
+    color: white;
+}
+
+.no-btn {
+    background-color: #f44336; /* Red */
+    color: white;
+    position: relative; /* This is important for moving it later */
+}
